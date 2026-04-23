@@ -230,3 +230,30 @@ header {
 .buy-button:hover {
     background: #e64a19;
 }
+
+/* Search Area Modifications */
+.header-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 1rem;
+}
+
+.search-input {
+    padding: 0.8rem 1.5rem;
+    border-radius: 50px;
+    border: 1px solid var(--border-color);
+    width: 350px;
+    font-size: 1rem;
+    font-family: 'Outfit', sans-serif;
+    outline: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    background: var(--card-bg);
+    color: var(--text-primary);
+}
+
+.search-input:focus {
+    border-color: var(--accent-secondary);
+    box-shadow: 0 4px 12px rgba(87, 45, 145, 0.15);
+}

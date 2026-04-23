@@ -1,0 +1,23 @@
+# Ambientes Virtuais Python
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Metadados e Arquivos de Sistema
+.DS_Store
+.vscode/
+.idea/
+
+# Dados, Dependências e Logs Locais (Outputs do Crawler)
+*.db
+*.sqlite
+*.sqlite3
+amazon_offers_history.db
+amazon_products_local.json
+cheapest_offers.json
+debug_amazon.html
+*.log

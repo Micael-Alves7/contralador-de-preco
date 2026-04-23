@@ -141,4 +141,24 @@ function renderChart(stats, canvasId) {
     });
 }
 
-document.addEventListener('DOMContentLoaded', initDashboard);
+function setupSearch() {
+    const input = document.getElementById('searchInput');
+    input.addEventListener('input', (e) => {
+        const searchTerm = e.target.value.toLowerCase();
+        const cards = document.querySelectorAll('.card');
+        
+        cards.forEach(card => {
+            const title = card.querySelector('.variant-title').textContent.toLowerCase();
+            if (title.includes(searchTerm)) {
+                card.style.display = 'flex';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    initDashboard();
+    setupSearch();
+});
